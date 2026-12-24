@@ -6,7 +6,7 @@ __all__ = [
 
 MOTOR_MODEL = "sts3215"
 BUS_PORT = "/dev/cu.usbmodem5B901499261"
-CALIBRATION_PATH = "calibration_backup.json"
+CALIBRATION_PATH = "calibration_normacore.json"
 
 
 MOTORS = {

@@ -1,0 +1,58 @@
+{
+    "joint_1": {
+        "id": 1,
+        "drive_mode": 0,
+        "homing_offset": -1915,
+        "range_min": 1157,
+        "range_max": 2868
+    },
+    "joint_2": {
+        "id": 2,
+        "drive_mode": 0,
+        "homing_offset": 1948,
+        "range_min": 994,
+        "range_max": 3102
+    },
+    "joint_3": {
+        "id": 3,
+        "drive_mode": 0,
+        "homing_offset": -1837,
+        "range_min": 903,
+        "range_max": 3197
+    },
+    "joint_4": {
+        "id": 4,
+        "drive_mode": 0,
+        "homing_offset": -1476,
+        "range_min": 1057,
+        "range_max": 3219
+    },
+    "joint_5": {
+        "id": 5,
+        "drive_mode": 0,
+        "homing_offset": -1620,
+        "range_min": 557,
+        "range_max": 3528
+    },
+    "joint_6": {
+        "id": 6,
+        "drive_mode": 0,
+        "homing_offset": -1768,
+        "range_min": 1055,
+        "range_max": 3009
+    },
+    "joint_7": {
+        "id": 7,
+        "drive_mode": 0,
+        "homing_offset": -581,
+        "range_min": 1430,
+        "range_max": 3062
+    },
+    "gripper": {
+        "id": 8,
+        "drive_mode": 0,
+        "homing_offset": 947,
+        "range_min": 1274,
+        "range_max": 2809
+    }
+}
